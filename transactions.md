@@ -11,7 +11,7 @@ Official Yankees transactions from **November 2 through December 14, 2026**, tak
 
 The 40-man roster did not change after December 1. The December 9 Rule 5 moves and the December 13 Giants trade were minor-league transactions.
 
-Trade descriptions are repeated once per player in the API. Each trade is listed once here.
+Trade descriptions are repeated once per player in the API. Each trade is listed once here. The feed also uses both "RailRiders" and "Highlanders" for the Triple-A affiliate in this window. Those names are copied from the feed, not standardized.
 
 ## Major-league and 40-man moves
 

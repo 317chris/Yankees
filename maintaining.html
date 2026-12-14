@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maintaining this site · Yankees Fan Site</title>
+  <link rel="icon" href="assets/yankees-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">New York</span>
+        <span class="brand-name">Yankees</span>
+      </a>
+      <a href="index.html">Home</a>
+      <a href="roster.html">Roster</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="news.html">News</a>
+      <a href="transactions.html">Transactions</a>
+    </nav>
+  </header>
+  <main id="content">
+    <h1>Maintaining this site</h1>
+    <p>Refresh this site on <strong>Monday, Wednesday, and Friday</strong>, America/New_York. Skip a day only if you cannot reach the sources. Do not invent a roster spot, a game, a start time, or a TV assignment to fill a gap.</p>
+    <h2>Each refresh</h2>
+    <ol>
+    <li>Re-check the live sources below. The MLB Stats API is the primary machine-readable source. Use MLB.com, Yankees press releases, and ESPN to confirm anything that would change a page.</li>
+    <li>Compare the live 40-man roster to <code>data/roster.json</code> and the new transactions to <code>data/transactions.json</code>.</li>
+    <li>For 2027, request the schedule with <code>hydrate=broadcasts</code>. Update <code>data/schedule.json</code> and <code>schedule.md</code> only when a game, time, opponent, venue, or broadcaster actually differs. Leave TV as <strong>TBD</strong> until a broadcast object or an official listing names the network.</li>
+    <li>Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change the <strong>Last updated</strong> line in <code>README.md</code> or <code>index.html</code>.</li>
+    <li>If something did change, update the matching <code>.html</code> page as well as the <code>.md</code> file. GitHub Pages serves the HTML, the same way the Games repo serves <code>index.html</code>. Then set <strong>Last updated</strong> in <code>README.md</code> and <code>index.html</code> to that day's date in Eastern Time, and commit. Bump that timestamp only when a page changed.</li>
+    </ol>
+    <p>Commit messages stay short and name the date and the change:</p>
+    <p><code>2026-12-16: roster + transactions updated (Player X DFA'd)</code></p>
+    <p><code>2026-12-18: no roster change; December 17 bargaining note added to news</code></p>
+    <h2>Files</h2>
+    <table>
+    <thead>
+    <tr>
+    <th>File</th>
+    <th>What it holds</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td><code>index.html</code></td>
+    <td>The page GitHub Pages serves at the site root. Same role as <code>index.html</code> in the Games repo.</td>
+    </tr>
+    <tr>
+    <td><code>roster.html</code>, <code>schedule.html</code>, <code>news.html</code>, <code>transactions.html</code></td>
+    <td>The pages visitors open from the home page.</td>
+    </tr>
+    <tr>
+    <td><code>README.md</code> and the other <code>.md</code> files</td>
+    <td>The same words, kept so the content still lives in Markdown.</td>
+    </tr>
+    <tr>
+    <td><code>data/roster.json</code></td>
+    <td>Same roster, for a diff.</td>
+    </tr>
+    <tr>
+    <td><code>data/transactions.json</code></td>
+    <td>Same transaction window, for a diff. One trade is one object even when the API repeats it.</td>
+    </tr>
+    <tr>
+    <td><code>data/schedule.json</code></td>
+    <td>162 regular-season games. <code>broadcast</code> is <code>null</code> until MLB publishes one.</td>
+    </tr>
+    </tbody>
+    </table>
+    <p><code>assets/style.css</code> is the shared stylesheet. The logo watermark is <code>assets/yankees-logo.svg</code>. <code>.nojekyll</code> tells GitHub Pages to serve these HTML files directly. Do not delete it. Without it, Pages runs Jekyll and the folder stops behaving like the Games site.</p>
+    <h2>Sources to open</h2>
+    <ul>
+    <li>40-man roster: <a href="https://statsapi.mlb.com/api/v1/teams/147/roster?rosterType=40Man">https://statsapi.mlb.com/api/v1/teams/147/roster?rosterType=40Man</a></li>
+    <li>Human-readable roster: <a href="https://www.mlb.com/yankees/roster/40-man">https://www.mlb.com/yankees/roster/40-man</a></li>
+    <li>Transactions (shift the dates forward): <a href="https://statsapi.mlb.com/api/v1/transactions?teamId=147&amp;startDate=2026-11-02&amp;endDate=2026-12-14">https://statsapi.mlb.com/api/v1/transactions?teamId=147&amp;startDate=2026-11-02&amp;endDate=2026-12-14</a></li>
+    <li>Yankees transaction log: <a href="https://www.mlb.com/yankees/roster/transactions">https://www.mlb.com/yankees/roster/transactions</a></li>
+    <li>2027 schedule and broadcasts: <a href="https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;teamId=147&amp;season=2027&amp;gameType=R&amp;hydrate=broadcasts">https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;teamId=147&amp;season=2027&amp;gameType=R&amp;hydrate=broadcasts</a></li>
+    <li>Yankees schedule: <a href="https://www.mlb.com/yankees/schedule">https://www.mlb.com/yankees/schedule</a></li>
+    <li>ESPN roster: <a href="https://www.espn.com/mlb/team/roster/_/name/nyy/new-york-yankees">https://www.espn.com/mlb/team/roster/_/name/nyy/new-york-yankees</a></li>
+    <li>ESPN transactions: <a href="https://www.espn.com/mlb/team/transactions/_/name/nyy">https://www.espn.com/mlb/team/transactions/_/name/nyy</a></li>
+    <li>News: MLB.com Yankees coverage and club press releases at <code>mlb.com/press-release/</code> and <code>mlb.com/news/</code></li>
+    </ul>
+    <p>When a dollar figure appears only as "according to a source," keep that attribution. When the Stats API and a press release disagree, show both wordings and do not pick a number the club did not publish.</p>
+    <h2>Schedule and TV</h2>
+    <p>The regular-season list is complete as published: 162 games. Twenty start times were still <code>startTimeTBD</code> on December 14, 2026, and every broadcaster was unpublished. Spring training (32 games, February 19 through March 22, 2027) is noted on the schedule page and is not mixed into the regular-season tables.</p>
+    <h2>GitHub Pages</h2>
+    <p>Pages builds from the <strong>main</strong> branch, <strong>root</strong> folder (<code>/</code>). <code>index.html</code> in that folder is the site visitors get. Publishing from a docs folder, or from a gh-pages branch, will not match these links.</p>
+    <p>The footer disclaimer and the Wikimedia Commons credit stay on every page. Do not drop them.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>This is an unofficial fan site. It is not affiliated with, endorsed by, or sponsored by Major League Baseball, the New York Yankees, or the Major League Baseball Players Association. Names, marks, and the club logo belong to their owners and are used here for identification.</p>
+      <p>Logo: <a href="https://commons.wikimedia.org/wiki/File:New_York_Yankees_Primary_Logo.svg">New York Yankees Primary Logo</a> from Wikimedia Commons. Commons marks the image as trademarked and describes the file as public domain in the United States because the copyright was not renewed. File retrieved December 14, 2026.</p>
+      <p><a href="maintaining.html">How this site is updated</a></p>
+    </div>
+  </footer>
+</body>
+</html>

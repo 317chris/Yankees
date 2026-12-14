@@ -14,8 +14,8 @@ Refresh this site on **Monday, Wednesday, and Friday**, America/New_York. Skip a
 1. Re-check the live sources below. The MLB Stats API is the primary machine-readable source. Use MLB.com, Yankees press releases, and ESPN to confirm anything that would change a page.
 2. Compare the live 40-man roster to `data/roster.json` and the new transactions to `data/transactions.json`.
 3. For 2027, request the schedule with `hydrate=broadcasts`. Update `data/schedule.json` and `schedule.md` only when a game, time, opponent, venue, or broadcaster actually differs. Leave TV as **TBD** until a broadcast object or an official listing names the network.
-4. Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change the **Last updated** line in `README.md`.
-5. If something did change, set **Last updated** in `README.md` to that day's date in Eastern Time, then commit. Bump that timestamp only when a page changed.
+4. Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change the **Last updated** line in `README.md` or `index.html`.
+5. If something did change, update the matching `.html` page as well as the `.md` file. GitHub Pages serves the HTML, the same way the Games repo serves `index.html`. Then set **Last updated** in `README.md` and `index.html` to that day's date in Eastern Time, and commit. Bump that timestamp only when a page changed.
 
 Commit messages stay short and name the date and the change:
 
@@ -27,16 +27,14 @@ Commit messages stay short and name the date and the change:
 
 | File | What it holds |
 | --- | --- |
-| `README.md` | Home page. Jekyll permalink `/` so GitHub Pages serves it at the site root. |
-| `roster.md` | 40-man roster for readers. |
-| `schedule.md` | Every 2027 regular-season game. |
-| `news.md` | Notable items from about the last four to six weeks, with dates and links. |
-| `transactions.md` | Recent moves, with dates and links. |
+| `index.html` | The page GitHub Pages serves at the site root. Same role as `index.html` in the Games repo. |
+| `roster.html`, `schedule.html`, `news.html`, `transactions.html` | The pages visitors open from the home page. |
+| `README.md` and the other `.md` files | The same words, kept so the content still lives in Markdown. |
 | `data/roster.json` | Same roster, for a diff. |
 | `data/transactions.json` | Same transaction window, for a diff. One trade is one object even when the API repeats it. |
 | `data/schedule.json` | 162 regular-season games. `broadcast` is `null` until MLB publishes one. |
 
-`_layouts/default.html` and `assets/style.css` are the shared layout. The logo watermark is `assets/yankees-logo.svg`.
+`assets/style.css` is the shared stylesheet. The logo watermark is `assets/yankees-logo.svg`. `.nojekyll` tells GitHub Pages to serve these HTML files directly. Do not delete it. Without it, Pages runs Jekyll and the folder stops behaving like the Games site.
 
 ## Sources to open
 
@@ -58,6 +56,6 @@ The regular-season list is complete as published: 162 games. Twenty start times 
 
 ## GitHub Pages
 
-The site is a project site. `_config.yml` sets `baseurl` to `/Yankees`. Pages should build from the **main** branch, **root** folder (`/`). Publishing from a docs folder, or from a gh-pages branch, will not match these links.
+Pages builds from the **main** branch, **root** folder (`/`). `index.html` in that folder is the site visitors get. Publishing from a docs folder, or from a gh-pages branch, will not match these links.
 
 The footer disclaimer and the Wikimedia Commons credit stay on every page. Do not drop them.

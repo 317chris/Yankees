@@ -1,0 +1,18 @@
+title: Yankees Fan Site
+description: Unofficial New York Yankees fan site with the 40-man roster, 2027 schedule, news, and transactions.
+url: "https://317chris.github.io"
+baseurl: "/Yankees"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default

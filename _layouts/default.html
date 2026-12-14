@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · Yankees Fan Site</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="icon" href="{{ '/assets/yankees-logo.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-kicker">New York</span>
+        <span class="brand-name">Yankees</span>
+      </a>
+      <a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/roster/' | relative_url }}" {% if page.url contains '/roster' %}aria-current="page"{% endif %}>Roster</a>
+      <a href="{{ '/schedule/' | relative_url }}" {% if page.url contains '/schedule' %}aria-current="page"{% endif %}>Schedule</a>
+      <a href="{{ '/news/' | relative_url }}" {% if page.url contains '/news' %}aria-current="page"{% endif %}>News</a>
+      <a href="{{ '/transactions/' | relative_url }}" {% if page.url contains '/transactions' %}aria-current="page"{% endif %}>Transactions</a>
+    </nav>
+  </header>
+  <main id="content">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>This is an unofficial fan site. It is not affiliated with, endorsed by, or sponsored by Major League Baseball, the New York Yankees, or the Major League Baseball Players Association. Names, marks, and the club logo belong to their owners and are used here for identification.</p>
+      <p>Logo: <a href="https://commons.wikimedia.org/wiki/File:New_York_Yankees_Primary_Logo.svg">New York Yankees Primary Logo</a> from Wikimedia Commons. Commons marks the image as trademarked and describes the file as public domain in the United States because the copyright was not renewed. File retrieved December 14, 2026.</p>
+      <p><a href="{{ '/maintaining/' | relative_url }}">How this site is updated</a></p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var base = {{ site.baseurl | jsonify }};
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        var href = a.getAttribute("href");
+        if (!href || /^[a-z]+:/i.test(href) || href.charAt(0) === "#") return;
+        var hash = "";
+        var hashAt = href.indexOf("#");
+        if (hashAt >= 0) {
+          hash = href.slice(hashAt);
+          href = href.slice(0, hashAt);
+        }
+        var clean = href.split("?")[0];
+        var dataAt = clean.toLowerCase().lastIndexOf("data/");
+        if (dataAt >= 0 && /\.json$/i.test(clean)) {
+          a.setAttribute("href", base + "/" + clean.slice(dataAt) + hash);
+          return;
+        }
+        if (!/\.md$/i.test(clean)) return;
+        var file = clean.split("/").pop().replace(/\.md$/i, "");
+        var path = file.toLowerCase() === "readme" ? "/" : "/" + file.toLowerCase() + "/";
+        a.setAttribute("href", base + path + hash);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+---
+layout: default
+title: Maintaining this site
+permalink: /maintaining/
+description: Monday, Wednesday, and Friday refresh steps for the Yankees fan site.
+---
+
+# Maintaining this site
+
+Refresh this site on **Monday, Wednesday, and Friday**, America/New_York. Skip a day only if you cannot reach the sources. Do not invent a roster spot, a game, a start time, or a TV assignment to fill a gap.
+
+## Each refresh
+
+1. Re-check the live sources below. The MLB Stats API is the primary machine-readable source. Use MLB.com, Yankees press releases, and ESPN to confirm anything that would change a page.
+2. Compare the live 40-man roster to `data/roster.json` and the new transactions to `data/transactions.json`.
+3. For 2027, request the schedule with `hydrate=broadcasts`. Update `data/schedule.json` and `schedule.md` only when a game, time, opponent, venue, or broadcaster actually differs. Leave TV as **TBD** until a broadcast object or an official listing names the network.
+4. Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change the **Last updated** line in `README.md`.
+5. If something did change, set **Last updated** in `README.md` to that day's date in Eastern Time, then commit. Bump that timestamp only when a page changed.
+
+Commit messages stay short and name the date and the change:
+
+`2026-12-16: roster + transactions updated (Player X DFA'd)`
+
+`2026-12-18: no roster change; December 17 bargaining note added to news`
+
+## Files
+
+| File | What it holds |
+| --- | --- |
+| `README.md` | Home page. Jekyll permalink `/` so GitHub Pages serves it at the site root. |
+| `roster.md` | 40-man roster for readers. |
+| `schedule.md` | Every 2027 regular-season game. |
+| `news.md` | Notable items from about the last four to six weeks, with dates and links. |
+| `transactions.md` | Recent moves, with dates and links. |
+| `data/roster.json` | Same roster, for a diff. |
+| `data/transactions.json` | Same transaction window, for a diff. One trade is one object even when the API repeats it. |
+| `data/schedule.json` | 162 regular-season games. `broadcast` is `null` until MLB publishes one. |
+
+`_layouts/default.html` and `assets/style.css` are the shared layout. The logo watermark is `assets/yankees-logo.svg`.
+
+## Sources to open
+
+- 40-man roster: <https://statsapi.mlb.com/api/v1/teams/147/roster?rosterType=40Man>
+- Human-readable roster: <https://www.mlb.com/yankees/roster/40-man>
+- Transactions (shift the dates forward): <https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14>
+- Yankees transaction log: <https://www.mlb.com/yankees/roster/transactions>
+- 2027 schedule and broadcasts: <https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=147&season=2027&gameType=R&hydrate=broadcasts>
+- Yankees schedule: <https://www.mlb.com/yankees/schedule>
+- ESPN roster: <https://www.espn.com/mlb/team/roster/_/name/nyy/new-york-yankees>
+- ESPN transactions: <https://www.espn.com/mlb/team/transactions/_/name/nyy>
+- News: MLB.com Yankees coverage and club press releases at `mlb.com/press-release/` and `mlb.com/news/`
+
+When a dollar figure appears only as "according to a source," keep that attribution. When the Stats API and a press release disagree, show both wordings and do not pick a number the club did not publish.
+
+## Schedule and TV
+
+The regular-season list is complete as published: 162 games. Twenty start times were still `startTimeTBD` on December 14, 2026, and every broadcaster was unpublished. Spring training (32 games, February 19 through March 22, 2027) is noted on the schedule page and is not mixed into the regular-season tables.
+
+## GitHub Pages
+
+The site is a project site. `_config.yml` sets `baseurl` to `/Yankees`. Pages should build from the **main** branch, **root** folder (`/`). Publishing from a docs folder, or from a gh-pages branch, will not match these links.
+
+The footer disclaimer and the Wikimedia Commons credit stay on every page. Do not drop them.

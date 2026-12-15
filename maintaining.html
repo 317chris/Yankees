@@ -30,8 +30,8 @@
     <li>Re-check the live sources below. The MLB Stats API is the primary machine-readable source. Use MLB.com, Yankees press releases, and ESPN to confirm anything that would change a page.</li>
     <li>Compare the live 40-man roster to <code>data/roster.json</code> and the new transactions to <code>data/transactions.json</code>.</li>
     <li>For 2027, request the schedule with <code>hydrate=broadcasts</code>. Update <code>data/schedule.json</code> and <code>schedule.md</code> only when a game, time, opponent, venue, or broadcaster actually differs. Leave TV as <strong>TBD</strong> until a broadcast object or an official listing names the network.</li>
-    <li>Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change <code>data/meta.json</code> or the <strong>Last updated</strong> line.</li>
-    <li>If something did change, update the matching <code>.html</code> page as well as the <code>.md</code> file. GitHub Pages serves the HTML, the same way the Games repo serves <code>index.html</code>. Then set <code>data/meta.json</code> <code>last_updated</code> to the commit time in ISO 8601 with an Eastern offset, for example <code>2026-12-15T08:05:00-05:00</code>, and write that same moment into <code>index.html</code> as plain HTML: <code>Last updated: Tuesday, Dec 15, 2026, 8:05 AM ET</code>. Put the same line in <code>README.md</code>. The formatted text has to be in the HTML itself so it still shows if JavaScript does not run. Bump that timestamp only when a page changed.</li>
+    <li>Edit roster, schedule, news, and transaction files only when their content changed.</li>
+    <li>On every Monday, Wednesday, and Friday check, set <code>data/meta.json</code> <code>last_updated</code> to the time of that run in ISO 8601 with an Eastern offset, for example <code>2026-12-15T08:05:00-05:00</code>, and write that same moment into <code>index.html</code> as plain HTML: <code>Last updated: Tuesday, Dec 15, 2026, 8:05 AM ET</code>. Put the same line in <code>README.md</code>. The formatted text has to be in the HTML itself so it still shows if JavaScript does not run. Commit this timestamp even when nothing else changed, with a message like <code>2026-12-17: Refresh timestamp, no roster changes</code>. When other pages did change, update the matching <code>.html</code> file as well as the <code>.md</code> file, and include those changes in the same commit. GitHub Pages serves the HTML, the same way the Games repo serves <code>index.html</code>.</li>
     </ol>
     <p>Commit messages stay short and name the date and the change:</p>
     <p><code>2026-12-16: roster + transactions updated (Player X DFA'd)</code></p>
@@ -59,7 +59,7 @@
     </tr>
     <tr>
     <td><code>data/meta.json</code></td>
-    <td>Home-page <code>last_updated</code> time, ISO 8601 with an Eastern offset. Update it on every commit that changes the site, and write the same moment into <code>index.html</code>.</td>
+    <td>Home-page <code>last_updated</code> time, ISO 8601 with an Eastern offset. Every Monday, Wednesday, and Friday check updates this and the line in <code>index.html</code>, then commits, even when nothing else changed.</td>
     </tr>
     <tr>
     <td><code>data/roster.json</code></td>

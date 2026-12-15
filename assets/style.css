@@ -184,6 +184,20 @@ p, li { max-width: 72ch; }
   text-transform: uppercase;
 }
 
+.updated {
+  display: inline-block;
+  margin: 0.15rem 0 0.2rem;
+  padding: 0.4rem 0.75rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--navy);
+  font-size: 0.95rem;
+  max-width: none;
+}
+
+.updated time { font-weight: 600; }
+
 .callout {
   background: var(--card);
   border-left: 4px solid var(--navy);

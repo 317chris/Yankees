@@ -14,8 +14,8 @@ Refresh this site on **Monday, Wednesday, and Friday**, America/New_York. Skip a
 1. Re-check the live sources below. The MLB Stats API is the primary machine-readable source. Use MLB.com, Yankees press releases, and ESPN to confirm anything that would change a page.
 2. Compare the live 40-man roster to `data/roster.json` and the new transactions to `data/transactions.json`.
 3. For 2027, request the schedule with `hydrate=broadcasts`. Update `data/schedule.json` and `schedule.md` only when a game, time, opponent, venue, or broadcaster actually differs. Leave TV as **TBD** until a broadcast object or an official listing names the network.
-4. Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change the **Last updated** line in `README.md` or `index.html`.
-5. If something did change, update the matching `.html` page as well as the `.md` file. GitHub Pages serves the HTML, the same way the Games repo serves `index.html`. Then set **Last updated** in `README.md` and `index.html` to that day's date in Eastern Time, and commit. Bump that timestamp only when a page changed.
+4. Edit only the files whose content changed. If the roster, schedule, news, and transactions are all unchanged, do not commit, and do not change `data/meta.json` or the **Last updated** line.
+5. If something did change, update the matching `.html` page as well as the `.md` file. GitHub Pages serves the HTML, the same way the Games repo serves `index.html`. Then set `data/meta.json` `last_updated` to the commit time in ISO 8601 with an Eastern offset, for example `2026-12-15T08:05:00-05:00`, and write that same moment into `index.html` as plain HTML: `Last updated: Tuesday, Dec 15, 2026, 8:05 AM ET`. Put the same line in `README.md`. The formatted text has to be in the HTML itself so it still shows if JavaScript does not run. Bump that timestamp only when a page changed.
 
 Commit messages stay short and name the date and the change:
 
@@ -30,6 +30,7 @@ Commit messages stay short and name the date and the change:
 | `index.html` | The page GitHub Pages serves at the site root. Same role as `index.html` in the Games repo. |
 | `roster.html`, `schedule.html`, `news.html`, `transactions.html` | The pages visitors open from the home page. |
 | `README.md` and the other `.md` files | The same words, kept so the content still lives in Markdown. |
+| `data/meta.json` | Home-page `last_updated` time, ISO 8601 with an Eastern offset. Update it on every commit that changes the site, and write the same moment into `index.html`. |
 | `data/roster.json` | Same roster, for a diff. |
 | `data/transactions.json` | Same transaction window, for a diff. One trade is one object even when the API repeats it. |
 | `data/schedule.json` | 162 regular-season games. `broadcast` is `null` until MLB publishes one. |

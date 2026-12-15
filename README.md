@@ -9,7 +9,9 @@ description: Unofficial New York Yankees fan site. Roster, 2027 schedule, news, 
 
 An unofficial fan site for the New York Yankees: the current 40-man roster, the full 2027 regular-season schedule, recent news, and recent transactions.
 
-**Last updated:** Monday, December 14, 2026 (Eastern Time)
+**Last updated:** Tuesday, Dec 15, 2026, 8:00 AM ET
+
+That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into `index.html` as plain text, so visitors see it even if JavaScript does not run. On every refresh that actually changes the site, update both files and this line. If nothing changed, do not commit, and do not bump the timestamp. See [How this site is updated](MAINTAINING.md).
 
 ## On this site
 

@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-16",
   "timezone": "America/New_York",
   "team_id": 147,
   "window": {
     "start": "2026-11-02",
-    "end": "2026-12-14"
+    "end": "2026-12-16"
   },
-  "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14",
+  "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-16",
   "note": "Trade rows that repeat one description are stored once, with every named player.",
   "transactions": [
     {
@@ -87,29 +87,6 @@
     },
     {
       "date": "2026-11-17",
-      "type_code": "SFA",
-      "type": "Signed as Free Agent",
-      "players": [
-        "David Bednar"
-      ],
-      "player_ids": [
-        670280
-      ],
-      "description": "New York Yankees signed free agent RHP David Bednar.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        },
-        {
-          "name": "Press release",
-          "url": "https://www.mlb.com/press-release/additional-yankees-transactions-11-17-26"
-        }
-      ],
-      "note": "Accepted the qualifying offer and is on the 40-man. A later MLB.com story described that offer as $23.15 million."
-    },
-    {
-      "date": "2026-11-17",
       "type_code": "CLW",
       "type": "Claimed Off Waivers",
       "players": [
@@ -155,6 +132,29 @@
       "type_code": "SE",
       "type": "Selected",
       "players": [
+        "Garrett Martin"
+      ],
+      "player_ids": [
+        682003
+      ],
+      "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        },
+        {
+          "name": "Press release",
+          "url": "https://www.mlb.com/press-release/additional-yankees-transactions-11-17-26"
+        }
+      ],
+      "note": "Contract selected from Triple-A. On the 40-man."
+    },
+    {
+      "date": "2026-11-17",
+      "type_code": "SE",
+      "type": "Selected",
+      "players": [
         "Carlos Lagrange"
       ],
       "player_ids": [
@@ -175,15 +175,15 @@
     },
     {
       "date": "2026-11-17",
-      "type_code": "SE",
-      "type": "Selected",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
       "players": [
-        "Garrett Martin"
+        "David Bednar"
       ],
       "player_ids": [
-        682003
+        670280
       ],
-      "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders.",
+      "description": "New York Yankees signed free agent RHP David Bednar.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -194,7 +194,7 @@
           "url": "https://www.mlb.com/press-release/additional-yankees-transactions-11-17-26"
         }
       ],
-      "note": "Contract selected from Triple-A. On the 40-man."
+      "note": "Accepted the qualifying offer and is on the 40-man. A later MLB.com story described that offer as $23.15 million."
     },
     {
       "date": "2026-11-20",
@@ -312,29 +312,6 @@
       "type_code": "SFA",
       "type": "Signed as Free Agent",
       "players": [
-        "Tim Hill"
-      ],
-      "player_ids": [
-        657612
-      ],
-      "description": "New York Yankees signed free agent LHP Tim Hill.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        },
-        {
-          "name": "Press release",
-          "url": "https://www.mlb.com/press-release/yankees-re-sign-tim-hill"
-        }
-      ],
-      "note": "Major-league deal for 2027 with a club option for 2028. On the 40-man. MLB.com later reported the guarantee as $2.25 million."
-    },
-    {
-      "date": "2026-11-24",
-      "type_code": "SFA",
-      "type": "Signed as Free Agent",
-      "players": [
         "Brent Suter"
       ],
       "player_ids": [
@@ -354,6 +331,29 @@
       "note": "Major-league deal for 2027 with a club option for 2028. On the 40-man. The press release does not state a salary."
     },
     {
+      "date": "2026-11-24",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Tim Hill"
+      ],
+      "player_ids": [
+        657612
+      ],
+      "description": "New York Yankees signed free agent LHP Tim Hill.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        },
+        {
+          "name": "Press release",
+          "url": "https://www.mlb.com/press-release/yankees-re-sign-tim-hill"
+        }
+      ],
+      "note": "Major-league deal for 2027 with a club option for 2028. On the 40-man. MLB.com later reported the guarantee as $2.25 million."
+    },
+    {
       "date": "2026-11-25",
       "type_code": "SFA",
       "type": "Signed as Free Agent",
@@ -364,6 +364,25 @@
         842879
       ],
       "description": "New York Yankees signed free agent LHP Luis Pineda to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-11-25",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Adrian Rodriguez"
+      ],
+      "player_ids": [
+        845277
+      ],
+      "description": "New York Yankees signed free agent RHP Adrian Rodriguez to a minor league contract.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -400,50 +419,12 @@
       "type_code": "SFA",
       "type": "Signed as Free Agent",
       "players": [
-        "Adrian Rodriguez"
-      ],
-      "player_ids": [
-        845277
-      ],
-      "description": "New York Yankees signed free agent RHP Adrian Rodriguez to a minor league contract.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        }
-      ],
-      "note": "Minor-league contract. Not on the 40-man."
-    },
-    {
-      "date": "2026-11-25",
-      "type_code": "SFA",
-      "type": "Signed as Free Agent",
-      "players": [
         "Yander Melendez"
       ],
       "player_ids": [
         845269
       ],
       "description": "New York Yankees signed free agent RHP Yander Melendez to a minor league contract.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        }
-      ],
-      "note": "Minor-league contract. Not on the 40-man."
-    },
-    {
-      "date": "2026-11-30",
-      "type_code": "SFA",
-      "type": "Signed as Free Agent",
-      "players": [
-        "Kosei Hiroike"
-      ],
-      "player_ids": [
-        845265
-      ],
-      "description": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -500,6 +481,25 @@
     },
     {
       "date": "2026-11-30",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Kosei Hiroike"
+      ],
+      "player_ids": [
+        845265
+      ],
+      "description": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-11-30",
       "type_code": "TR",
       "type": "Trade",
       "players": [
@@ -524,6 +524,29 @@
         }
       ],
       "note": "Caballero came off the 40-man. Rucker is on it. Nathan Taylor was in the trade and is not on the 40-man."
+    },
+    {
+      "date": "2026-12-01",
+      "type_code": "DES",
+      "type": "Designated for Assignment",
+      "players": [
+        "Bradley Hanner"
+      ],
+      "player_ids": [
+        690440
+      ],
+      "description": "New York Yankees designated RHP Bradley Hanner for assignment.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        },
+        {
+          "name": "Press release",
+          "url": "https://www.mlb.com/press-release/yankees-re-sign-rhp-paul-blackburn-x5463"
+        }
+      ],
+      "note": "Designated for assignment to clear a 40-man spot for Blackburn. Not on the current 40-man. No later transaction through December 16 shows a trade, release, or outright."
     },
     {
       "date": "2026-12-01",
@@ -569,29 +592,6 @@
     },
     {
       "date": "2026-12-01",
-      "type_code": "DES",
-      "type": "Designated for Assignment",
-      "players": [
-        "Bradley Hanner"
-      ],
-      "player_ids": [
-        690440
-      ],
-      "description": "New York Yankees designated RHP Bradley Hanner for assignment.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        },
-        {
-          "name": "Press release",
-          "url": "https://www.mlb.com/press-release/yankees-re-sign-rhp-paul-blackburn-x5463"
-        }
-      ],
-      "note": "Designated for assignment to clear a 40-man spot for Blackburn. Not on the current 40-man. No later transaction through December 14 shows a trade, release, or outright."
-    },
-    {
-      "date": "2026-12-01",
       "type_code": "SFA",
       "type": "Signed as Free Agent",
       "players": [
@@ -622,31 +622,12 @@
       "type_code": "R5M",
       "type": "Rule 5 Draft Minors",
       "players": [
-        "Danny Watson"
+        "Geoffrey Gilbert"
       ],
       "player_ids": [
-        702130
+        687280
       ],
-      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson in the Rule 5 Draft, AAA Phase.",
-      "sources": [
-        {
-          "name": "MLB Stats API transactions",
-          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
-        }
-      ],
-      "note": "Rule 5, AAA phase. Minor-league. Not a 40-man move."
-    },
-    {
-      "date": "2026-12-09",
-      "type_code": "R5M",
-      "type": "Rule 5 Draft Minors",
-      "players": [
-        "Trent Sellers"
-      ],
-      "player_ids": [
-        815587
-      ],
-      "description": "Minnesota Twins purchased contract of RHP Trent Sellers in the Rule 5 Draft, AAA Phase.",
+      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert in the Rule 5 Draft, AAA Phase.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -679,12 +660,12 @@
       "type_code": "R5M",
       "type": "Rule 5 Draft Minors",
       "players": [
-        "Hans Montero"
+        "Kelly Austin"
       ],
       "player_ids": [
-        694215
+        675502
       ],
-      "description": "Pittsburgh Pirates purchased contract of 3B Hans Montero in the Rule 5 Draft, AAA Phase.",
+      "description": "Minnesota Twins purchased contract of RHP Kelly Austin in the Rule 5 Draft, AAA Phase.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -698,12 +679,12 @@
       "type_code": "R5M",
       "type": "Rule 5 Draft Minors",
       "players": [
-        "Geoffrey Gilbert"
+        "Trent Sellers"
       ],
       "player_ids": [
-        687280
+        815587
       ],
-      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert in the Rule 5 Draft, AAA Phase.",
+      "description": "Minnesota Twins purchased contract of RHP Trent Sellers in the Rule 5 Draft, AAA Phase.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -736,12 +717,12 @@
       "type_code": "R5M",
       "type": "Rule 5 Draft Minors",
       "players": [
-        "Kelly Austin"
+        "Danny Watson"
       ],
       "player_ids": [
-        675502
+        702130
       ],
-      "description": "Minnesota Twins purchased contract of RHP Kelly Austin in the Rule 5 Draft, AAA Phase.",
+      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson in the Rule 5 Draft, AAA Phase.",
       "sources": [
         {
           "name": "MLB Stats API transactions",
@@ -749,6 +730,140 @@
         }
       ],
       "note": "Rule 5, AAA phase. Minor-league. Not a 40-man move."
+    },
+    {
+      "date": "2026-12-09",
+      "type_code": "R5M",
+      "type": "Rule 5 Draft Minors",
+      "players": [
+        "Hans Montero"
+      ],
+      "player_ids": [
+        694215
+      ],
+      "description": "Pittsburgh Pirates purchased contract of 3B Hans Montero in the Rule 5 Draft, AAA Phase.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-11-02&endDate=2026-12-14"
+        }
+      ],
+      "note": "Rule 5, AAA phase. Minor-league. Not a 40-man move."
+    },
+    {
+      "date": "2026-12-10",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Ramón Rodríguez"
+      ],
+      "player_ids": [
+        670232
+      ],
+      "description": "New York Yankees signed free agent C Ramón Rodríguez to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-12-10",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Ronald Rosario"
+      ],
+      "player_ids": [
+        691385
+      ],
+      "description": "New York Yankees signed free agent C Ronald Rosario to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-12-10",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Luis Durango"
+      ],
+      "player_ids": [
+        691411
+      ],
+      "description": "New York Yankees signed free agent OF Luis Durango to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-12-12",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Eli Morgan"
+      ],
+      "player_ids": [
+        669212
+      ],
+      "description": "New York Yankees signed free agent RHP Eli Morgan to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
+    },
+    {
+      "date": "2026-12-13",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Evan Fitterer"
+      ],
+      "player_ids": [
+        683157
+      ],
+      "description": "New York Yankees signed free agent RHP Evan Fitterer to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
     },
     {
       "date": "2026-12-13",
@@ -775,6 +890,29 @@
       ],
       "note": "Minor-league trade during the lockout. Neither player is on the 40-man. The press release says the return was international signing bonus pool money and does not state a dollar amount. The Stats API says cash.",
       "press_release_wording": "The Yankees' press release says they acquired minor-league infielder/outfielder Evan Estévez and right-hander José Trevizo for international signing bonus pool money. The Stats API description says the return was cash and does not use accents. The press release does not state a dollar amount."
+    },
+    {
+      "date": "2026-12-14",
+      "type_code": "SFA",
+      "type": "Signed as Free Agent",
+      "players": [
+        "Dayan Frias"
+      ],
+      "player_ids": [
+        682679
+      ],
+      "description": "New York Yankees signed free agent 3B Dayan Frias to a minor league contract.",
+      "sources": [
+        {
+          "name": "MLB Stats API transactions",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=147&startDate=2026-12-10&endDate=2026-12-16"
+        },
+        {
+          "name": "MLB.com December transactions",
+          "url": "https://www.mlb.com/yankees/roster/transactions/2026/12"
+        }
+      ],
+      "note": "Minor-league contract. Not on the 40-man."
     }
   ]
 }

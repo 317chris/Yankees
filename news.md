@@ -7,7 +7,15 @@ description: Recent Yankees and MLB news, including the December 2026 lockout.
 
 # News
 
-Yankees and Major League Baseball items from roughly November 2 through December 14, 2026. Each item is tied to an MLB.com story, a Yankees press release, or the MLB Stats API. Dates are Eastern Time.
+Yankees and Major League Baseball items from roughly November 2 through December 18, 2026. Each item is tied to an MLB.com story, a Yankees press release, or the MLB Stats API. Dates are Eastern Time.
+
+## December 17, 2026 — Second bargaining session since the lockout
+
+MLB and the Players Association met Thursday, their second bargaining session since the lockout began on December 2. MLB.com reported that they discussed non-economic issues, including sports betting and transactions, and did not discuss the major economic issues. The salary cap and floor remain MLB's proposal. The union has called that system a non-starter.
+
+MLB.com said this was the last meeting scheduled before the end of the year. The two sides plan a holiday break and to resume talks in January. No January date is given in that story.
+
+- [MLB.com, December 17, 2026](https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout)
 
 ## December 13, 2026 — Minor-league trade with the Giants
 
@@ -26,7 +34,7 @@ MLB and the Players Association met in Manhattan, their first bargaining session
 
 The same story said the union rejected MLB's proposal to cut the regular season from 162 games to 154, and rejected expanding the Division Series from a best-of-five to a best-of-seven. MLB is still proposing a salary cap and floor. The union has called that a non-starter.
 
-Another session was scheduled for the following Thursday, which is December 17, 2026.
+Another session was scheduled for the following Thursday, December 17, 2026. That meeting was held. See the December 17 item above.
 
 - [MLB.com, December 10, 2026](https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026)
 
